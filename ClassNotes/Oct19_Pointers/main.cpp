@@ -27,6 +27,12 @@ int main (){
     std::cout << &joe.isManager << std::endl;
     std::cout << &joe.wage << std::endl;
     std::cout << &joe.id << std::endl;
+    Employee* ptr_joe = &joe; 
+    *ptr_number_of_steps = 40; 
+
+    //Lines 33 and 34 are the same thing first dereference and then dot sub element 
+    (*ptr_joe).wage = 15; 
+    ptr_joe-> wage = 20;//combine deference and . opertator 
 
     Color color = blue;
     std::cout << sizeof(color) << std::endl;
